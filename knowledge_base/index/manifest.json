@@ -1,0 +1,59 @@
+{
+  "built_utc": "2026-12-03T18:24:10+00:00",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "dimension": 384,
+  "n_chunks": 783,
+  "sources": [
+    {
+      "id": "nasa-cmapss-readme",
+      "ok": true,
+      "chunks": 4
+    },
+    {
+      "id": "saxena-2008-damage-propagation",
+      "ok": true,
+      "chunks": 60
+    },
+    {
+      "id": "cmapss-users-guide",
+      "ok": true,
+      "chunks": 125
+    },
+    {
+      "id": "saxena-2010-prognostic-metrics",
+      "ok": true,
+      "chunks": 155
+    },
+    {
+      "id": "darrah-2022-deep-learning-rul",
+      "ok": true,
+      "chunks": 62
+    },
+    {
+      "id": "nasa-grc-turbine-engines",
+      "ok": true,
+      "chunks": 7
+    },
+    {
+      "id": "nasa-grc-combustion",
+      "ok": true,
+      "chunks": 5
+    },
+    {
+      "id": "faa-ac-120-16g",
+      "ok": true,
+      "chunks": 213
+    },
+    {
+      "id": "faa-ac-120-17b",
+      "ok": true,
+      "chunks": 145
+    },
+    {
+      "id": "local-sensor-definitions",
+      "ok": true,
+      "chunks": 7
+    }
+  ],
+  "flagged_chunks": 0
+}

@@ -1,0 +1,94 @@
+[
+  {
+    "id": "nasa-cmapss-readme",
+    "title": "NASA C-MAPSS Turbofan Engine Degradation Simulation Data Set - readme",
+    "url": "https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data",
+    "type": "local_raw",
+    "path": "data/raw/readme.txt",
+    "publisher": "NASA Prognostics Center of Excellence",
+    "category": "Dataset documentation",
+    "license_note": "NASA dataset documentation (U.S. Government work)."
+  },
+  {
+    "id": "saxena-2008-damage-propagation",
+    "title": "Damage Propagation Modeling for Aircraft Engine Run-to-Failure Simulation (Saxena, Goebel, Simon, Eklund, PHM08)",
+    "url": "https://ntrs.nasa.gov/api/citations/20090029214/downloads/20090029214.pdf",
+    "type": "pdf",
+    "publisher": "NASA Technical Reports Server",
+    "category": "Dataset documentation / predictive maintenance research",
+    "license_note": "NASA Technical Reports Server, publicly available."
+  },
+  {
+    "id": "cmapss-users-guide",
+    "title": "User's Guide for the Commercial Modular Aero-Propulsion System Simulation (C-MAPSS), NASA/TM-2007-215026",
+    "url": "https://ntrs.nasa.gov/api/citations/20070034949/downloads/20070034949.pdf",
+    "type": "pdf",
+    "publisher": "NASA Technical Reports Server",
+    "category": "Engine simulation and sensor documentation",
+    "license_note": "NASA Technical Memorandum, publicly available."
+  },
+  {
+    "id": "saxena-2010-prognostic-metrics",
+    "title": "Metrics for Offline Evaluation of Prognostic Performance (Saxena et al.)",
+    "url": "https://ntrs.nasa.gov/api/citations/20100039169/downloads/20100039169.pdf",
+    "type": "pdf",
+    "publisher": "NASA Technical Reports Server",
+    "category": "Predictive maintenance research",
+    "license_note": "NASA Technical Reports Server, publicly available."
+  },
+  {
+    "id": "darrah-2022-deep-learning-rul",
+    "title": "Developing Deep Learning Models for System Remaining Useful Life Predictions: Application to Aircraft Engines (Darrah et al., PHM 2022)",
+    "url": "https://ntrs.nasa.gov/api/citations/20220009583/downloads/Darrah_PHM_2022.pdf",
+    "type": "pdf",
+    "publisher": "NASA Technical Reports Server",
+    "category": "Predictive maintenance research",
+    "license_note": "NASA Technical Reports Server, publicly available."
+  },
+  {
+    "id": "nasa-grc-turbine-engines",
+    "title": "Gas Turbine Propulsion - NASA Glenn Beginner's Guide to Aeronautics",
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/turbine-engines/",
+    "type": "html",
+    "publisher": "NASA Glenn Research Center",
+    "category": "Engine educational material",
+    "license_note": "NASA educational web content (U.S. Government work)."
+  },
+  {
+    "id": "nasa-grc-combustion",
+    "title": "Combustion - NASA Glenn Beginner's Guide to Aeronautics",
+    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/combustion/",
+    "type": "html",
+    "publisher": "NASA Glenn Research Center",
+    "category": "Engine educational material",
+    "license_note": "NASA educational web content (U.S. Government work)."
+  },
+  {
+    "id": "faa-ac-120-16g",
+    "title": "FAA Advisory Circular AC 120-16G, Air Carrier Maintenance Programs",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_120-16G.pdf",
+    "type": "pdf",
+    "publisher": "U.S. Federal Aviation Administration",
+    "category": "Maintenance organisation information",
+    "license_note": "FAA advisory circular (U.S. Government work)."
+  },
+  {
+    "id": "faa-ac-120-17b",
+    "title": "FAA Advisory Circular AC 120-17B, Reliability Program Methods - Standards for Determining Time Limitations",
+    "url": "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_120-17B.pdf",
+    "type": "pdf",
+    "publisher": "U.S. Federal Aviation Administration",
+    "category": "Maintenance organisation information / reliability",
+    "license_note": "FAA advisory circular (U.S. Government work)."
+  },
+  {
+    "id": "local-sensor-definitions",
+    "title": "C-MAPSS FD001 sensor definitions (compiled from Saxena et al. 2008, Table 2)",
+    "url": "https://ntrs.nasa.gov/api/citations/20090029214/downloads/20090029214.pdf",
+    "type": "local",
+    "path": "knowledge_base/local/cmapss_sensor_definitions.md",
+    "publisher": "Project compilation of NASA source table",
+    "category": "Engine sensor definitions",
+    "license_note": "Compiled by this project from the cited NASA paper."
+  }
+]

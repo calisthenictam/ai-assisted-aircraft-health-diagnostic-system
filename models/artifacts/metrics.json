@@ -1,0 +1,191 @@
+{
+  "trained_utc": "2026-12-03T18:17:52+00:00",
+  "dataset": "FD001",
+  "rul_cap": 125,
+  "selection_metric": "GroupKFold (by engine) validation RMSE on training engines",
+  "selected_model": "hist_gradient_boosting",
+  "cv": {
+    "linear_regression": {
+      "cv_rmse_mean": 18.435298062682428,
+      "cv_rmse_std": 0.8677843339725108,
+      "cv_mae_mean": 14.75764379780152,
+      "cv_mae_std": 0.7196206106641526,
+      "folds": 5
+    },
+    "random_forest": {
+      "cv_rmse_mean": 14.36850719308345,
+      "cv_rmse_std": 0.3984409072646767,
+      "cv_mae_mean": 9.874451329983325,
+      "cv_mae_std": 0.47112772792318053,
+      "folds": 5
+    },
+    "hist_gradient_boosting": {
+      "cv_rmse_mean": 14.10743593861849,
+      "cv_rmse_std": 0.4117903174410704,
+      "cv_mae_mean": 9.512762464340597,
+      "cv_mae_std": 0.363007207757056,
+      "folds": 5
+    }
+  },
+  "test": {
+    "linear_regression": {
+      "last_cycle_rmse": 20.29048755465703,
+      "last_cycle_mae": 15.654383795883373,
+      "last_cycle_rmse_vs_capped_truth": 19.184088271247536,
+      "last_cycle_phm08_score": 766.7630379878448,
+      "all_rows_rmse_vs_capped_truth": 18.10795247699223,
+      "all_rows_mae_vs_capped_truth": 14.27552742218367,
+      "interval_level": 0.8,
+      "interval_coverage_last_cycle_capped": 0.79,
+      "mean_error_last_cycle": 0.813602957249499,
+      "n_engines": 100
+    },
+    "random_forest": {
+      "last_cycle_rmse": 16.050693958223672,
+      "last_cycle_mae": 11.925161937500956,
+      "last_cycle_rmse_vs_capped_truth": 14.781472080489754,
+      "last_cycle_phm08_score": 396.90036479411384,
+      "all_rows_rmse_vs_capped_truth": 13.693381012754202,
+      "all_rows_mae_vs_capped_truth": 9.069251222022311,
+      "interval_level": 0.8,
+      "interval_coverage_last_cycle_capped": 0.78,
+      "mean_error_last_cycle": 0.770285108328325,
+      "n_engines": 100
+    },
+    "hist_gradient_boosting": {
+      "last_cycle_rmse": 15.145368230952412,
+      "last_cycle_mae": 11.373418356976401,
+      "last_cycle_rmse_vs_capped_truth": 13.890158246668214,
+      "last_cycle_phm08_score": 354.76876064508957,
+      "all_rows_rmse_vs_capped_truth": 13.615100850087225,
+      "all_rows_mae_vs_capped_truth": 8.924038885984404,
+      "interval_level": 0.8,
+      "interval_coverage_last_cycle_capped": 0.78,
+      "mean_error_last_cycle": 0.356528679754452,
+      "n_engines": 100
+    }
+  },
+  "test_note": "Official test set used once for final evaluation; non-selected models shown for transparency only.",
+  "interval_bins": [
+    {
+      "low": 0.0,
+      "high": 40.0,
+      "q_low": -6.552478064453618,
+      "q_high": 6.057367631899812,
+      "n": 3770
+    },
+    {
+      "low": 40.0,
+      "high": 80.0,
+      "q_low": -18.697464437894318,
+      "q_high": 21.623286146328816,
+      "n": 3651
+    },
+    {
+      "low": 80.0,
+      "high": Infinity,
+      "q_low": -20.68264138604755,
+      "q_high": 17.73230184462176,
+      "n": 13210
+    }
+  ],
+  "anomaly": {
+    "threshold": 0.5879370852437975,
+    "calibration": {
+      "fit_engines": 80,
+      "calibration_engines": 20,
+      "fit_rows": 3680,
+      "calibration_rows": 920,
+      "calibration_engine_ids": [
+        1,
+        5,
+        11,
+        13,
+        19,
+        23,
+        31,
+        32,
+        34,
+        40,
+        45,
+        46,
+        54,
+        71,
+        74,
+        77,
+        78,
+        81,
+        84,
+        91
+      ],
+      "threshold_quantile": 0.995
+    },
+    "train_heldout_engines": {
+      "dataset": "train (calibration engines)",
+      "bands": {
+        "rul>125": {
+          "rows": 1550,
+          "if_flag_rate": 0.01096774193548387,
+          "anomaly_flag_rate": 0.01096774193548387
+        },
+        "50<rul<=125": {
+          "rows": 1500,
+          "if_flag_rate": 0.24,
+          "anomaly_flag_rate": 0.27666666666666667
+        },
+        "20<rul<=50": {
+          "rows": 600,
+          "if_flag_rate": 0.91,
+          "anomaly_flag_rate": 0.915
+        },
+        "rul<=20": {
+          "rows": 420,
+          "if_flag_rate": 1.0,
+          "anomaly_flag_rate": 1.0
+        }
+      }
+    },
+    "test": {
+      "dataset": "official test set (truncated trajectories)",
+      "bands": {
+        "rul>125": {
+          "rows": 7952,
+          "if_flag_rate": 0.006664989939637827,
+          "anomaly_flag_rate": 0.006916498993963783
+        },
+        "50<rul<=125": {
+          "rows": 4258,
+          "if_flag_rate": 0.10873649600751527,
+          "anomaly_flag_rate": 0.1357444809769845
+        },
+        "20<rul<=50": {
+          "rows": 763,
+          "if_flag_rate": 0.747051114023591,
+          "anomaly_flag_rate": 0.8138925294888598
+        },
+        "rul<=20": {
+          "rows": 123,
+          "if_flag_rate": 1.0,
+          "anomaly_flag_rate": 1.0
+        }
+      }
+    }
+  },
+  "n_features": 71,
+  "sensors": [
+    "s2",
+    "s3",
+    "s4",
+    "s7",
+    "s8",
+    "s9",
+    "s11",
+    "s12",
+    "s13",
+    "s14",
+    "s15",
+    "s17",
+    "s20",
+    "s21"
+  ]
+}
